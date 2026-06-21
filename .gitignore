@@ -1,0 +1,25 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+
+# Model weights (too large, download separately)
+weights/*.pth
+
+# Dataset (download separately from Kaggle)
+raw-img/
+
+# IDE
+.vscode/
+.idea/
+
+# Uploads
+.uploads/
+
+# Generated PPT
+*.pptx
